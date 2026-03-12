@@ -1,0 +1,127 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #10b981;
+    --primary-dark: #059669;
+    --bg-gradient: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    --panel-bg: #ffffff;
+    --text-main: #1e293b;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-gradient);
+    padding: 20px;
+}
+
+.panel {
+    height: 95%;
+    width: 100%;
+    max-width: 1300px;
+    background: var(--panel-bg);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+}
+
+.ptop {
+    padding: 0 40px;
+    height: 100px;
+    width: 100%;
+    background-color: var(--primary);
+    display: flex;
+    justify-content: space-between; /* Better than space-around for modern feel */
+    align-items: center;
+    color: white;
+}
+
+.elem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.elem h2 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+.box {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+    padding: 10px 20px;
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.4rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    min-width: 60px;
+    text-align: center;
+}
+
+.pbtm {
+    padding: 30px;
+    flex-grow: 1;
+    width: 100%;
+    display: flex;
+    align-content: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    overflow-y: auto;
+}
+    
+.bubble {
+    height: 50px;
+    width: 50px;
+    background-color: #f1f5f9;
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-dark);
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bubble:hover {
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.4);
+}
+
+.bubble:active {
+    transform: scale(0.9);
+}
+
+/* Custom Scrollbar for the panel */
+.pbtm::-webkit-scrollbar {
+    width: 8px;
+}
+.pbtm::-webkit-scrollbar-thumb {
+    background: #e2e8f0;
+    border-radius: 10px;
+}
